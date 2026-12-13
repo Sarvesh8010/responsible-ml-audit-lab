@@ -615,9 +615,6 @@ License: Creative Commons Attribution 4.0 International (CC BY 4.0).
 ### Project Attribution
 
 The project was independently implemented as a modular responsible-machine-learning auditing framework.
-
-The repository `BeTechBo/German-Credit-Risk-Analysis` was considered as a reference for project inspiration. This project does not claim ownership of that repository or imply permission to reuse its code. The implementation and experimental workflow presented here are independently developed.
-
 ---
 
 ## 14. Project Status
