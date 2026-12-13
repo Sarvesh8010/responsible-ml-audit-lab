@@ -1,0 +1,47 @@
+{
+  "experiment": "German Credit DP Logistic Regression",
+  "created_at_utc": "2026-12-13T10:44:20.000068+00:00",
+  "python_version": "3.13.2",
+  "numpy_version": "2.5.5",
+  "pandas_version": "3.1.2",
+  "scikit_learn_version": "1.6.1",
+  "scipy_version": "1.17.0",
+  "diffprivlib_version": "0.6.6",
+  "epsilon_values": [
+    0.5,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "random_seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "data_norm": 10.0,
+  "C": 1.0,
+  "max_iter": 2000,
+  "tol": 0.0001,
+  "target_mapping": {
+    "0": "Good credit",
+    "1": "Bad credit"
+  },
+  "favourable_prediction_for_fairness": "Predicted good credit (class 0)",
+  "cost_matrix": {
+    "actual_bad_predicted_good": 5,
+    "actual_good_predicted_bad": 1
+  },
+  "delta": 0,
+  "privacy_scope": "The guarantee applies to the diffprivlib LogisticRegression training mechanism under its documented assumptions. It does not make the original public dataset, preprocessing, or all project outputs private.",
+  "accounting_note": "Each epsilon/seed fit is a separate DP model release. Releasing multiple models requires composition accounting; do not describe the collection as having the epsilon of one model.",
+  "clipping": {
+    "norm": "L2",
+    "fixed_bound": 10.0,
+    "train_rows_clipped": 0,
+    "test_rows_clipped": 0,
+    "max_train_norm_before_clipping": 7.1113305096528645,
+    "max_test_norm_before_clipping": 7.427429045955351
+  }
+}

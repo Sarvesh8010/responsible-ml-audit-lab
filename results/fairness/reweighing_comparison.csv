@@ -1,0 +1,33 @@
+Experiment,Audited Attribute,Metric,Value,Accuracy,ROC AUC
+Standard Logistic Regression,gender,Demographic Parity Difference,0.12643000353815315,0.78,0.8040476190476191
+Standard Logistic Regression,gender,Disparate Impact Ratio,0.8416777433170876,0.78,0.8040476190476191
+Standard Logistic Regression,gender,Equal Opportunity Difference,0.07982261640798227,0.78,0.8040476190476191
+Standard Logistic Regression,gender,Equalized Odds Difference,0.17500000000000004,0.78,0.8040476190476191
+Standard Logistic Regression,age_group,Demographic Parity Difference,0.19413919413919412,0.78,0.8040476190476191
+Standard Logistic Regression,age_group,Disparate Impact Ratio,0.7601809954751132,0.78,0.8040476190476191
+Standard Logistic Regression,age_group,Equal Opportunity Difference,0.11089108910891088,0.78,0.8040476190476191
+Standard Logistic Regression,age_group,Equalized Odds Difference,0.11089108910891088,0.78,0.8040476190476191
+Class Balanced Logistic Regression,gender,Demographic Parity Difference,0.08892558084679791,0.75,0.8058333333333333
+Class Balanced Logistic Regression,gender,Disparate Impact Ratio,0.8510764368951216,0.75,0.8058333333333333
+Class Balanced Logistic Regression,gender,Equal Opportunity Difference,0.06454791820645478,0.75,0.8058333333333333
+Class Balanced Logistic Regression,gender,Equalized Odds Difference,0.07500000000000001,0.75,0.8058333333333333
+Class Balanced Logistic Regression,age_group,Demographic Parity Difference,0.1575091575091575,0.75,0.8058333333333333
+Class Balanced Logistic Regression,age_group,Disparate Impact Ratio,0.7455621301775148,0.75,0.8058333333333333
+Class Balanced Logistic Regression,age_group,Equal Opportunity Difference,0.058363731109953076,0.75,0.8058333333333333
+Class Balanced Logistic Regression,age_group,Equalized Odds Difference,0.21052631578947367,0.75,0.8058333333333333
+Gender Reweighing,gender,Demographic Parity Difference,0.01769076542045045,0.76,0.8008333333333334
+Gender Reweighing,gender,Disparate Impact Ratio,0.9765807962529275,0.76,0.8008333333333334
+Gender Reweighing,gender,Equal Opportunity Difference,0.015028332101502895,0.76,0.8008333333333334
+Gender Reweighing,gender,Equalized Odds Difference,0.025000000000000022,0.76,0.8008333333333334
+Gender Reweighing,age_group,Demographic Parity Difference,0.09157509157509158,0.76,0.8008333333333334
+Gender Reweighing,age_group,Disparate Impact Ratio,0.8868778280542986,0.76,0.8008333333333334
+Gender Reweighing,age_group,Equal Opportunity Difference,0.029181865554976594,0.76,0.8008333333333334
+Gender Reweighing,age_group,Equalized Odds Difference,0.14304993252361675,0.76,0.8008333333333334
+Age Reweighing,gender,Demographic Parity Difference,0.0956480717065692,0.775,0.8046428571428571
+Age Reweighing,gender,Disparate Impact Ratio,0.878026770942999,0.775,0.8046428571428571
+Age Reweighing,gender,Equal Opportunity Difference,0.06972160630697222,0.775,0.8046428571428571
+Age Reweighing,gender,Equalized Odds Difference,0.09999999999999998,0.775,0.8046428571428571
+Age Reweighing,age_group,Demographic Parity Difference,0.16849816849816845,0.775,0.8046428571428571
+Age Reweighing,age_group,Disparate Impact Ratio,0.7918552036199096,0.775,0.8046428571428571
+Age Reweighing,age_group,Equal Opportunity Difference,0.10099009900990097,0.775,0.8046428571428571
+Age Reweighing,age_group,Equalized Odds Difference,0.10099009900990097,0.775,0.8046428571428571

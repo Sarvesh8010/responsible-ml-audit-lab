@@ -1,0 +1,4 @@
+Age Generalisation,Records Before Suppression,Minimum K Before Suppression,Classes Below K=5 Before Suppression,Records Released,Records Suppressed,Suppression Rate,Minimum K After Suppression,K=5 Satisfied After Suppression,Normalised Age Information Loss
+5-year age bands,1000,1,27,941,59,0.05900000000000005,5,True,0.0211211477151966
+10-year age bands,1000,1,10,977,23,0.02300000000000002,5,True,0.0420657259833309
+20-year age bands,1000,2,3,991,9,0.009000000000000008,5,True,0.08316815626351448

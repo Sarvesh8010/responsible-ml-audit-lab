@@ -1,0 +1,17 @@
+Mitigation,Audited Attribute,Metric,Value,Accuracy
+ThresholdOptimizer - gender,gender,Demographic Parity Difference,0.02736171718363012,0.73
+ThresholdOptimizer - gender,gender,Disparate Impact Ratio,0.951857231790828,0.73
+ThresholdOptimizer - gender,gender,Equal Opportunity Difference,0.0002463661000245976,0.73
+ThresholdOptimizer - gender,gender,Equalized Odds Difference,0.024999999999999994,0.73
+ThresholdOptimizer - gender,age_group,Demographic Parity Difference,0.1062271062271063,0.73
+ThresholdOptimizer - gender,age_group,Disparate Impact Ratio,0.8284023668639052,0.73
+ThresholdOptimizer - gender,age_group,Equal Opportunity Difference,0.06578947368421051,0.73
+ThresholdOptimizer - gender,age_group,Equalized Odds Difference,0.2631578947368421,0.73
+ThresholdOptimizer - age_group,gender,Demographic Parity Difference,0.12937846444156154,0.595
+ThresholdOptimizer - age_group,gender,Disparate Impact Ratio,0.6951931091969991,0.595
+ThresholdOptimizer - age_group,gender,Equal Opportunity Difference,0.10051736881005174,0.595
+ThresholdOptimizer - age_group,gender,Equalized Odds Difference,0.15000000000000002,0.595
+ThresholdOptimizer - age_group,age_group,Demographic Parity Difference,0.0047619047619048005,0.595
+ThresholdOptimizer - age_group,age_group,Disparate Impact Ratio,0.9876543209876543,0.595
+ThresholdOptimizer - age_group,age_group,Equal Opportunity Difference,0.17894736842105263,0.595
+ThresholdOptimizer - age_group,age_group,Equalized Odds Difference,0.17894736842105263,0.595

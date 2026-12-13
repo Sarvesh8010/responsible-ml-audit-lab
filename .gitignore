@@ -1,0 +1,34 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+
+# Environment secrets
+.env
+.env.*
+
+# IDE
+.vscode/
+
+# Local historical backups and temporary artifacts
+backups/
+*.backup
+*.pre_*_backup
+*.pre_*_backup.*
+0])

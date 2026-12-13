@@ -1,0 +1,2 @@
+Model,Epsilon,Seed,Accuracy,Balanced Accuracy,Precision_Bad,Recall_Bad,F1_Bad,ROC_AUC_Bad,Brier_Score_Bad,Expected_Credit_Cost
+Standard Logistic Regression,,11,0.78,0.7095238095238094,0.6666666666666666,0.5333333333333333,0.5925925925925926,0.8040476190476191,0.15497100880525008,0.78

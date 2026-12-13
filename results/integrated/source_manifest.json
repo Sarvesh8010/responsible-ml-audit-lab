@@ -1,0 +1,453 @@
+{
+    "project": "Responsible AI Audit Lab",
+    "created_at_utc": "2026-12-13T18:24:36.551828+00:00",
+    "source_count": 9,
+    "sources": [
+        {
+            "name": "baseline",
+            "path": "baseline_model_results.csv",
+            "rows": 3,
+            "columns": [
+                "Model",
+                "Accuracy",
+                "Balanced Accuracy",
+                "Precision",
+                "Recall",
+                "F1 Score",
+                "ROC AUC",
+                "Brier Score",
+                "Expected Credit Cost"
+            ],
+            "sha256": "26006bcb7c8964de294ec205cf15523304630d2d92b38b21b442db5454c1a9b5"
+        },
+        {
+            "name": "fairness_cv",
+            "path": "fairness/cross_validation/cross_validation_summary.csv",
+            "rows": 6,
+            "columns": [
+                "Experiment",
+                "Accuracy_mean",
+                "Accuracy_std",
+                "Balanced Accuracy_mean",
+                "Balanced Accuracy_std",
+                "Precision_mean",
+                "Precision_std",
+                "Recall_mean",
+                "Recall_std",
+                "F1 Score_mean",
+                "F1 Score_std",
+                "ROC AUC_mean",
+                "ROC AUC_std",
+                "Brier Score_mean",
+                "Brier Score_std",
+                "Expected Credit Cost_mean",
+                "Expected Credit Cost_std",
+                "gender - Demographic Parity Difference_mean",
+                "gender - Demographic Parity Difference_std",
+                "gender - Disparate Impact Ratio_mean",
+                "gender - Disparate Impact Ratio_std",
+                "gender - Equal Opportunity Difference_mean",
+                "gender - Equal Opportunity Difference_std",
+                "gender - Equalized Odds Difference_mean",
+                "gender - Equalized Odds Difference_std",
+                "age_group - Demographic Parity Difference_mean",
+                "age_group - Demographic Parity Difference_std",
+                "age_group - Disparate Impact Ratio_mean",
+                "age_group - Disparate Impact Ratio_std",
+                "age_group - Equal Opportunity Difference_mean",
+                "age_group - Equal Opportunity Difference_std",
+                "age_group - Equalized Odds Difference_mean",
+                "age_group - Equalized Odds Difference_std"
+            ],
+            "sha256": "f2a805fdda4319b3ef3b3a75e21f5a735aaed165fbecc72c5222f8aad19159eb"
+        },
+        {
+            "name": "fairness_mitigation",
+            "path": "fairness/mitigation_comparison/mitigation_summary.csv",
+            "rows": 16,
+            "columns": [
+                "Method",
+                "Technique",
+                "Audited Attribute",
+                "Demographic Parity Difference",
+                "Disparate Impact Ratio",
+                "Equal Opportunity Difference",
+                "Equalized Odds Difference",
+                "Accuracy",
+                "ROC AUC",
+                "Evaluation Method"
+            ],
+            "sha256": "aeb397f8ed9b6756fe9eb15775663ddaec35ade9592c8609d3b9550c6e320575"
+        },
+        {
+            "name": "fairness_bootstrap",
+            "path": "fairness/fairness_bootstrap_confidence_intervals.csv",
+            "rows": 24,
+            "columns": [
+                "Attribute",
+                "Metric",
+                "Point Estimate",
+                "Confidence Level",
+                "Lower CI",
+                "Upper CI",
+                "Bootstrap Replicates",
+                "Valid Replicates",
+                "Invalid Replicates",
+                "Valid Fraction",
+                "Minimum Valid Fraction",
+                "Random State",
+                "Model"
+            ],
+            "sha256": "4bdc411529eb42f0dba4bf1182f4cc37e559cdf74227fdd9de9438d654017ec0"
+        },
+        {
+            "name": "explainability",
+            "path": "explainability/comparison/explainability_comparison_summary.csv",
+            "rows": 1,
+            "columns": [
+                "Spearman Rank Correlation",
+                "Spearman P Value",
+                "Top 10 SHAP Features",
+                "Top 10 Permutation Features",
+                "Top 10 Overlap Count",
+                "Top 10 Overlap Percentage"
+            ],
+            "sha256": "ac5df4f34fe75d4c241a11856be5d132a8a25839bcd2a69b6e6c0167546c8062"
+        },
+        {
+            "name": "robustness",
+            "path": "robustness/comparison/robustness_summary.csv",
+            "rows": 4,
+            "columns": [
+                "Experiment",
+                "Mean_Accuracy",
+                "Mean_Balanced_Accuracy",
+                "Mean_ROC_AUC",
+                "Mean_Prediction_Flip_Rate",
+                "Mean_Probability_Change",
+                "Maximum_ROC_AUC_Degradation",
+                "Maximum_Accuracy_Degradation"
+            ],
+            "sha256": "896f2e738f66d1db7e362a950c806e37db47eab1096456f75c179242405dafd2"
+        },
+        {
+            "name": "k_anonymity",
+            "path": "privacy/k_anonymity/k_anonymity_summary.csv",
+            "rows": 3,
+            "columns": [
+                "Age Generalisation",
+                "Records Before Suppression",
+                "Minimum K Before Suppression",
+                "Classes Below K=5 Before Suppression",
+                "Records Released",
+                "Records Suppressed",
+                "Suppression Rate",
+                "Minimum K After Suppression",
+                "K=5 Satisfied After Suppression",
+                "Normalised Age Information Loss"
+            ],
+            "sha256": "27cefab9142b1fcef8c6c4a0add1f6130441171bbd5c1d0c3ddbf09b54c5208a"
+        },
+        {
+            "name": "dp_utility",
+            "path": "privacy/differential_privacy/differential_privacy_results.csv",
+            "rows": 21,
+            "columns": [
+                "Model",
+                "Epsilon",
+                "Seed",
+                "Accuracy",
+                "Balanced Accuracy",
+                "Precision_Bad",
+                "Recall_Bad",
+                "F1_Bad",
+                "ROC_AUC_Bad",
+                "Brier_Score_Bad",
+                "Expected_Credit_Cost"
+            ],
+            "sha256": "7fb88a6dba9de10a9506a24ba575ac7ed751bdf66546f612a706f7dfe1e984cc"
+        },
+        {
+            "name": "dp_fairness",
+            "path": "privacy/differential_privacy/dp_fairness_summary.csv",
+            "rows": 42,
+            "columns": [
+                "Model",
+                "Epsilon",
+                "Seed",
+                "Sensitive_Attribute",
+                "Demographic_Parity_Gap",
+                "Disparate_Impact_Ratio",
+                "Equal_Opportunity_Gap_Good",
+                "FPR_Gap_Bad"
+            ],
+            "sha256": "b9b9704ff9b1d3c1ceb2cd7744d829dc98e30c59c65a9c5bf15691bc1c3d31bc"
+        }
+    ],
+    "environment": {
+        "python_version": "3.13.2",
+        "python_implementation": "CPython",
+        "platform": "Windows-11-10.0.26300-SP0",
+        "packages": {
+            "numpy": "2.5.5",
+            "pandas": "3.1.2",
+            "scipy": "1.17.0",
+            "scikit-learn": "1.6.1",
+            "matplotlib": "3.11.2",
+            "seaborn": "0.13.2",
+            "plotly": "7.2.0",
+            "streamlit": "1.68.0",
+            "pyyaml": "6.0.4",
+            "ucimlrepo": "0.0.7",
+            "fairlearn": "0.15.0",
+            "shap": "0.54.1",
+            "diffprivlib": "0.6.6",
+            "pytest": "9.2.0",
+            "jupyter": "1.1.1",
+            "setuptools": "84.2.1"
+        }
+    },
+    "git": {
+        "available": false,
+        "reason": "No local .git directory exists.",
+        "remote_information_collected": false
+    },
+    "datasets": {
+        "available": true,
+        "files": [
+            {
+                "filename": "german_credit_features.csv",
+                "sha256": "fdda3e0859fb6a90274a6048521c6e7ea64c8a6b2b8b107c4b6b713a3f82f83b",
+                "rows": 1000,
+                "columns": [
+                    "Attribute1",
+                    "Attribute2",
+                    "Attribute3",
+                    "Attribute4",
+                    "Attribute5",
+                    "Attribute6",
+                    "Attribute7",
+                    "Attribute8",
+                    "Attribute9",
+                    "Attribute10",
+                    "Attribute11",
+                    "Attribute12",
+                    "Attribute13",
+                    "Attribute14",
+                    "Attribute15",
+                    "Attribute16",
+                    "Attribute17",
+                    "Attribute18",
+                    "Attribute19",
+                    "Attribute20"
+                ],
+                "missing_values": 0
+            },
+            {
+                "filename": "german_credit_targets.csv",
+                "sha256": "b1c337b13a7a23f7529bf97b0e2c3b3300fd14696865302a2b321285a787de4c",
+                "rows": 1000,
+                "columns": [
+                    "class"
+                ],
+                "missing_values": 0
+            }
+        ]
+    },
+    "code": {
+        "available": true,
+        "file_count": 36,
+        "files": [
+            {
+                "path": "src/responsible_audit/__init__.py",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "path": "src/responsible_audit/data/__init__.py",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "path": "src/responsible_audit/data/download_dataset.py",
+                "sha256": "6b8b567e4bed7c6a7e5203e8ddb7551afe53047e6c133b18ed7e470c40c19b77"
+            },
+            {
+                "path": "src/responsible_audit/data/inspect_dataset.py",
+                "sha256": "519fc947c13ed0727cc080ef191787391cc8e00e10fd5d642125116a164e53d7"
+            },
+            {
+                "path": "src/responsible_audit/evaluation/__init__.py",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "path": "src/responsible_audit/explainability/__init__.py",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "path": "src/responsible_audit/explainability/compare_explainability.py",
+                "sha256": "609e158a12ae905908df4f9f85627bf4f504661964972dc5c20b3a3ddd305b29"
+            },
+            {
+                "path": "src/responsible_audit/explainability/permutation_importance.py",
+                "sha256": "7e423f603799159cf1c0da29e1195cb2ae7c6e81d44e370fa288cd56b3c0dbad"
+            },
+            {
+                "path": "src/responsible_audit/explainability/shap_analysis.py",
+                "sha256": "15003d1cadc80fb626c530534cdf41de175e4299bb158fd08dc5b30e34a2b22c"
+            },
+            {
+                "path": "src/responsible_audit/explainability/shap_stability.py",
+                "sha256": "b70b26bbc5b5be638f40d6ee1482484690e6efbcceac829cc0ca976c1b0154e7"
+            },
+            {
+                "path": "src/responsible_audit/explainability/shap_subgroup_analysis.py",
+                "sha256": "734831394d822f0866023c21c56422f59fd97b6c3e5fef88890e03dcc36d7980"
+            },
+            {
+                "path": "src/responsible_audit/fairness/__init__.py",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "path": "src/responsible_audit/fairness/bootstrap.py",
+                "sha256": "5bbaa061b08b0a74f603247a210ca84ffbdb8186eb8c4f44cc408f7b4c3835d0"
+            },
+            {
+                "path": "src/responsible_audit/fairness/compare_mitigation.py",
+                "sha256": "623997638eb54347cf72c6d1d1336352a6f5c4f60fab78f24b497c0321e974e5"
+            },
+            {
+                "path": "src/responsible_audit/fairness/cross_validation.py",
+                "sha256": "ed029b99311edf173351f90abc235b97cfbd25c683b53025f5492152af93cce0"
+            },
+            {
+                "path": "src/responsible_audit/fairness/fairness_metrics.py",
+                "sha256": "c536d375601122a716562f92e72da542e6eb9db4f41335e1099afcd3cf1ff5ea"
+            },
+            {
+                "path": "src/responsible_audit/fairness/reweighing.py",
+                "sha256": "582f56071c9bfd1f62cd79424be5eda7ac65717252167cf4fcf08c8eaab17b73"
+            },
+            {
+                "path": "src/responsible_audit/fairness/run_exponentiated_gradient.py",
+                "sha256": "6d21cda176c1709e139ed8c83bccf18a8103be098762a8960119ecbc2d90f857"
+            },
+            {
+                "path": "src/responsible_audit/fairness/run_fairness_audit.py",
+                "sha256": "11c10ce2d92d20218a3ba6a806dd8d581f922e55fffdaeb2cd84641a389ca93c"
+            },
+            {
+                "path": "src/responsible_audit/fairness/run_reweighing.py",
+                "sha256": "91144e4c7f33881fa5df972e8baa8d7f07a70fee9a72e998e5768c4e9f0f42fb"
+            },
+            {
+                "path": "src/responsible_audit/fairness/run_threshold_optimizer.py",
+                "sha256": "a94b51d4d193b3b0b2f8e79351a84bbc967fc1bc19b34060d87db0fc9f488d20"
+            },
+            {
+                "path": "src/responsible_audit/models/__init__.py",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "path": "src/responsible_audit/models/train_models.py",
+                "sha256": "2261ce63b9d3039a0f67c93d4ad4019a5632b50954a05d6d0a51725aa4345092"
+            },
+            {
+                "path": "src/responsible_audit/preprocessing/__init__.py",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "path": "src/responsible_audit/preprocessing/preprocessor.py",
+                "sha256": "d6be4387ba51cdf2c720cada1104721038dae093086a3acdb177a9ab8c6de5a6"
+            },
+            {
+                "path": "src/responsible_audit/privacy/__init__.py",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "path": "src/responsible_audit/privacy/differential_privacy.py",
+                "sha256": "5caa08057757c7d4c45ec28215670d0209f80840e372467126f47d50ecaab06c"
+            },
+            {
+                "path": "src/responsible_audit/privacy/k_anonymity.py",
+                "sha256": "9758e6075d252c08d2147007a44e7b87a57e0f0ff29fbec40d3547c49a2c0aaa"
+            },
+            {
+                "path": "src/responsible_audit/reporting/__init__.py",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "path": "src/responsible_audit/reporting/export.py",
+                "sha256": "827cf9b78814895e2bf8937ea3c92dafb9f2ecedbb2060320aeaf3d0a841a6d1"
+            },
+            {
+                "path": "src/responsible_audit/robustness/__init__.py",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "path": "src/responsible_audit/robustness/categorical_perturbation.py",
+                "sha256": "d110b1fc579a462d5eed5ce8a83a1b742adb007a2c7aa0e8e0462069fdcafd2a"
+            },
+            {
+                "path": "src/responsible_audit/robustness/compare_robustness.py",
+                "sha256": "14bfa2950830ba0c4e0717e55ad27f6412d386f65313f702b804d52a6ad3c31e"
+            },
+            {
+                "path": "src/responsible_audit/robustness/distribution_shift.py",
+                "sha256": "03dd80d0686a24759206d15bbac6d20880e148b589e9c77d944bff71fde19e71"
+            },
+            {
+                "path": "src/responsible_audit/robustness/missing_data_stress.py",
+                "sha256": "ba14a42d5a67677039e42a30cd7454bf652585f7b5c6ca7a1c72ae2b82548046"
+            },
+            {
+                "path": "src/responsible_audit/robustness/numeric_perturbation.py",
+                "sha256": "60d87be80a5af3d4fdffa7fb128890b84124f92b2f0bbf0c3bc582fbaf04cab0"
+            }
+        ]
+    },
+    "experiment_protocol": {
+        "baseline": {
+            "test_size": 0.2,
+            "split_strategy": "Stratified train/test split",
+            "random_state": 42
+        },
+        "fairness_cross_validation": {
+            "method": "RepeatedStratifiedKFold",
+            "n_splits": 5,
+            "n_repeats": 3,
+            "random_state": 42
+        },
+        "fairness_bootstrap": {
+            "replicates": 2000,
+            "confidence_level": 0.95,
+            "random_state": 42
+        },
+        "explainability": {
+            "permutation_importance_repeats": 20,
+            "random_state": 42
+        },
+        "differential_privacy": {
+            "epsilon_values": [
+                0.5,
+                1.0,
+                2.0,
+                4.0
+            ],
+            "random_seeds": [
+                11,
+                22,
+                33,
+                44,
+                55
+            ],
+            "data_norm": 10.0,
+            "logistic_regression_C": 1.0,
+            "max_iter": 2000,
+            "tolerance": 0.0001,
+            "jobs": 1
+        },
+        "target_mapping": {
+            "raw_class_1": "Good credit (0)",
+            "raw_class_2": "Bad credit (1)"
+        }
+    }
+}

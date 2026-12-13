@@ -1,0 +1,17 @@
+Mitigation,Audited Attribute,Metric,Value,Accuracy
+ExponentiatedGradient - gender,gender,Demographic Parity Difference,0.02948460903408423,0.76
+ExponentiatedGradient - gender,gender,Disparate Impact Ratio,0.9617327414664013,0.76
+ExponentiatedGradient - gender,gender,Equal Opportunity Difference,0.019462921901946317,0.76
+ExponentiatedGradient - gender,gender,Equalized Odds Difference,0.10000000000000003,0.76
+ExponentiatedGradient - gender,age_group,Demographic Parity Difference,0.13919413919413914,0.76
+ExponentiatedGradient - gender,age_group,Disparate Impact Ratio,0.8376068376068376,0.76
+ExponentiatedGradient - gender,age_group,Equal Opportunity Difference,0.044736842105263186,0.76
+ExponentiatedGradient - gender,age_group,Equalized Odds Difference,0.14304993252361675,0.76
+ExponentiatedGradient - age_group,gender,Demographic Parity Difference,0.055666941856351015,0.77
+ExponentiatedGradient - age_group,gender,Disparate Impact Ratio,0.928354584092289,0.77
+ExponentiatedGradient - age_group,gender,Equal Opportunity Difference,0.0007390983000739038,0.77
+ExponentiatedGradient - age_group,gender,Equalized Odds Difference,0.125,0.77
+ExponentiatedGradient - age_group,age_group,Demographic Parity Difference,0.19047619047619047,0.77
+ExponentiatedGradient - age_group,age_group,Disparate Impact Ratio,0.7777777777777778,0.77
+ExponentiatedGradient - age_group,age_group,Equal Opportunity Difference,0.044736842105263186,0.77
+ExponentiatedGradient - age_group,age_group,Equalized Odds Difference,0.044736842105263186,0.77
